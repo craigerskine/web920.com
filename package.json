@@ -15,22 +15,22 @@
     "Alpinejs"
   ],
   "devDependencies": {
-    "@11ty/eleventy": "^3.1.6",
-    "@11ty/eleventy-fetch": "^5.1.2",
+    "@11ty/eleventy": "^3.1.8",
+    "@11ty/eleventy-fetch": "^6.0.1",
     "@11ty/eleventy-navigation": "^1.0.5",
-    "@alpinejs/anchor": "^3.15.12",
-    "@alpinejs/focus": "^3.15.12",
+    "@alpinejs/anchor": "^3.17.6",
+    "@alpinejs/focus": "^3.17.6",
     "@twind/core": "^1.1.3",
     "@twind/preset-autoprefix": "^1.0.7",
     "@twind/preset-line-clamp": "^1.0.7",
     "@twind/preset-tailwind": "^1.1.4",
     "@twind/preset-typography": "^1.0.7",
-    "alpinejs": "^3.15.12",
+    "alpinejs": "^3.17.6",
     "eleventy-plugin-recent-changes": "^1.0.1",
-    "esbuild": "^0.25.12",
-    "iconify-icon": "^3.0.2",
+    "esbuild-wasm": "^0.28.2",
+    "iconify-icon": "^3.0.5",
     "instant.page": "^5.2.0",
-    "js-yaml": "^4.2.0",
-    "markdown-it-attrs": "^4.5.0"
+    "js-yaml": "^5.6.0",
+    "markdown-it-attrs": "^5.0.1"
   }
 }
